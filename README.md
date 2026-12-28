@@ -23,20 +23,29 @@
 
 ## التشغيل
 
+أنشئ ملف `.env` في مجلد المشروع الرئيسي، وضع فيه كلمة مرور قوية وفريدة لقاعدة البيانات:
+
+```dotenv
+DB_PASSWORD=replace-with-a-long-random-password
+```
+
+لا ترفع ملف `.env` إلى Git؛ الملف مستثنى في `.gitignore`.
+
+ثم شغّل:
+
 ```bash
-# من المجلد الرئيسي للمشروع
 docker compose up --pull always
 ```
 
-bashالتطبيق سيكون متاحاً على:
+الخدمات مربوطة بواجهة loopback على جهازك فقط:
 
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:5000
+- Frontend: http://localhost:3001
+- Backend API: http://localhost:5001
 - Database: localhost:5432
 
 ## الاستخدام
 
-1. افتح http://localhost:3000 في المتصفح
+1. افتح http://localhost:3001 في المتصفح
 2. انقر على "إنشاء دعوى جديدة"
 3. املأ البيانات:
    - عنوان الدعوى
@@ -64,6 +73,6 @@ masodat-najz/
 └── README.md
 ```
 
-language## المطورون
+## المطورون
 
 تم الإنشاء بواسطة Gordon - Docker AI Assistant
